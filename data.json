@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T23:36:31.947737+00:00",
+  "generatedAt": "2026-11-30T02:04:39.234873+00:00",
   "backfillWindowDays": 365,
   "sources": [
     {
@@ -106,6 +106,68 @@
     }
   ],
   "posts": [
+    {
+      "source": "line",
+      "sourceName": "라인",
+      "color": "#06C755",
+      "title": "AI 시대 필수 보안: 외부 가드레일 완벽 가이드",
+      "url": "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security",
+      "date": "2026-11-20T02:00:00+00:00",
+      "summary": "들어가며안녕하세요. LINE Plus에서 AI 서비스를 안전하게 사용하기 위한 가드레일을 개발하고 있는 김영현, 한종우, 장혁재, 이수아입니다.다양한 업무와 서비스에서 AI가 자연...",
+      "author": "",
+      "tags": [
+        "AI"
+      ],
+      "image": "thumbs/0cf18fef6b768e00.jpg",
+      "firstSeen": "2026-11-30T02:04:39.234873+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "내 인생 첫 바이브코딩",
+      "url": "https://techblog.gccompany.co.kr/%EB%82%B4-%EC%9D%B8%EC%83%9D-%EC%B2%AB-%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9-2ecaede5b629?source=rss----18356045d353---4",
+      "date": "2026-11-20T00:01:03+00:00",
+      "summary": "비개발자 동료들과 함께한 사내 바이브코딩 교육 회고 글. 임수빈(Melody) / Service Factory팀 들어가며 복도에서 수강생분을 마주치면 반갑게 물어봐요. “요즘 바이브코딩으로 뭐 만드세요?” 그러면 동공이 흔들리기 시작해요. 👀 올해 사내 바이브코딩 교육을 했어요. 회사에서 AI 시대에 맞춰 바이브코딩 교육이 필요하다고 봤고, 처음엔 외부 강사를 모시는 것도 검토했어요. 그런데 회사 업무를 아는 사람이 가르치는 게 낫겠다는 이야기도 있었고, 비용이나 장소 문제도 있어서 내부에서 하기",
+      "author": "임수빈Melody(멜로디) / ServiceFactory",
+      "tags": [
+        "AI"
+      ],
+      "image": "thumbs/8e84e57ee8b113f4.jpg",
+      "firstSeen": "2026-11-30T02:04:39.234873+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "복잡한 앱 URL Scheme, 딸-깍 한 번에 끝내기",
+      "url": "https://techblog.gccompany.co.kr/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%95%B1-url-scheme-%EB%94%B8-%EA%B9%8D-%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EA%B8%B0-ac7823e8fb47?source=rss----18356045d353---4",
+      "date": "2026-11-20T00:01:03+00:00",
+      "summary": "URL Scheme 생성·검증 도구를 만들며 배운 것들 글. 이승연(Sally) / Service Factory팀 혹시 이런 문자열, 본 적 있으세요? youtube://watch?v=NvDkY-yabC4 http:// 도 https:// 도 아닌, URL 같으면서도 어딘가 낯선 이 한 줄. 바로 URL Scheme 이에요. 흔히 앱 스킴 이라고 부르죠. URL Scheme은 앱 안의 특정 화면으로 곧장 데려다주는 링크예요. 웹에서 URL로 페이지를 열듯, 앱에서는 이 한 줄로 원하는 화면에 바로",
+      "author": "Sally 이승연 / Service Factory팀",
+      "tags": [
+        "AI 에이전트"
+      ],
+      "image": "thumbs/2a5d324e5d624d83.jpg",
+      "firstSeen": "2026-11-30T02:04:39.234873+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "60개 컴포넌트를 만들었는데 잘 쓰이고 있는지 모르겠어서 만든 디자인 시스템 디버깅 도구 이야기",
+      "url": "https://techblog.gccompany.co.kr/60%EA%B0%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%97%88%EB%8A%94%EB%8D%B0-%EC%9E%98-%EC%93%B0%EC%9D%B4%EA%B3%A0-%EC%9E%88%EB%8A%94%EC%A7%80-%EB%AA%A8%EB%A5%B4%EA%B2%A0%EC%96%B4%EC%84%9C-%EB%A7%8C%EB%93%A0-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%94%94%EB%B2%84%EA%B9%85-%EB%8F%84%EA%B5%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0-ce0949d2c643?source=rss----18356045d353---4",
+      "date": "2026-11-20T00:01:02+00:00",
+      "summary": "글. 오카무라 카에(Kylie) / 서비스웹개발팀 AI가 짠 코드, 정말 디자인 시스템을 쓰고 있을까요? 저희 조직은 현재 전사적으로 AI 에이전트 기반 개발을 적극적으로 도입하고 있습니다. Claude Code에 “이 화면을 YDS 컴포넌트를 잘 활용해서 구현해줘”라고 명령만 내리면 에이전트가 척척 코드를 작성해 줍니다. 하지만 여기서 한 가지 문제가 생겼습니다. 에이전트가 정말 디자인 시스템 컴포넌트를 사용했는지 완성된 화면만 봐서는 알 수가 없다는 점입니다. 사람이 직접 코드를 작성할 때는 ",
+      "author": "Kylie",
+      "tags": [
+        "AI",
+        "AI 에이전트",
+        "LLM"
+      ],
+      "image": "thumbs/dc99894637b857d6.jpg",
+      "firstSeen": "2026-11-30T02:04:39.234873+00:00"
+    },
     {
       "source": "naver",
       "sourceName": "네이버",
@@ -250,7 +312,7 @@
       "source": "banksalad",
       "sourceName": "뱅크샐러드",
       "color": "#536DFE",
-      "title": "AI가 바꾼 보험 영업의 방식, AI-Native Sales",
+      "title": "AI가 바꾼 영업의 방식, AI-Native Sales",
       "url": "https://corp.banksalad.com/blog/culture/bfs-ai-native-sales/",
       "date": "2026-11-10T00:00:00+00:00",
       "summary": "‘보험 영업’이라고 하면 흔히 상상하는 장면이 있습니다. 말을 잘하고, 낯을 가리지 않고, 지인에게도 자연스럽게 상품 얘기를 꺼내는 사람. 연락처에 저장된 이름의 수가 실력이 되는 일. 하지만 뱅크샐러드금융서비스의 보험 영업은 완전히 다릅니다. 오늘 누구에게 연락할지 고민하지 않아…",
