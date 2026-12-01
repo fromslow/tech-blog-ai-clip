@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:04:39.234873+00:00",
+  "generatedAt": "2026-11-30T23:34:51.708250+00:00",
   "backfillWindowDays": 365,
   "sources": [
     {
@@ -107,6 +107,37 @@
   ],
   "posts": [
     {
+      "source": "daangn",
+      "sourceName": "당근",
+      "color": "#FF6F0F",
+      "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+      "url": "https://medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938?source=rss----4505f82a2dbd---4",
+      "date": "2026-11-30T07:26:54+00:00",
+      "summary": "안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다. 모바일실은 당근 앱을 만드는 개발자와 PM, 디자이너를 위해 앱 빌드와 배포, 테스트 자동화 같은 개발 환경을 제공해요. 이 글에서는 에이전트가 당근 앱을 기기에서 확인하고 디버깅할 수 있도록 도와주는 도구인 Slipper를 소개하고, 로컬 테스트가 어떻게 달라졌는지 이야기해 보려고 해요. 로컬 테스트의 병목 요즘은 Claude Code 같은 에이전트로 코드를 작성하는 일이 많아져서 웬만한 수정은 몇 분이면 끝나요. 그런데 고",
+      "author": "Luke",
+      "tags": [
+        "LLM"
+      ],
+      "image": "thumbs/d3e77e55cb8f62e0.jpg",
+      "firstSeen": "2026-11-30T23:34:51.708250+00:00"
+    },
+    {
+      "source": "line",
+      "sourceName": "라인",
+      "color": "#06C755",
+      "title": "수동 모니터링을 줄이는 유사 텍스트 필터: MinHash 기반 검색부터 k-NN 분류까지",
+      "url": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+      "date": "2026-11-30T02:00:00+00:00",
+      "summary": "들어가며안녕하세요. LINE Plus에서 ML 엔지니어로 일하는 박희웅입니다. 저희 팀은 콘텐츠의 유해성을 판단하기 위해 다양한 AI/ML 모델을 개발하고 콘텐츠 모더레이션 시스템...",
+      "author": "",
+      "tags": [
+        "머신러닝",
+        "AI"
+      ],
+      "image": "thumbs/73af6e4b4a9ef384.jpg",
+      "firstSeen": "2026-11-30T23:34:51.708250+00:00"
+    },
+    {
       "source": "line",
       "sourceName": "라인",
       "color": "#06C755",
@@ -167,6 +198,37 @@
       ],
       "image": "thumbs/dc99894637b857d6.jpg",
       "firstSeen": "2026-11-30T02:04:39.234873+00:00"
+    },
+    {
+      "source": "kakao",
+      "sourceName": "카카오",
+      "color": "#FFB900",
+      "title": "같은 GPU로 더 많은 AI 요청을 처리할 수 있을까? ― KV 캐시 오프로딩 × EPP 라우팅: 계산 결과를 오래 남기고, 다음 요청이 그 결과를 찾아가게 하기",
+      "url": "https://tech.kakao.com/posts/848",
+      "date": "2026-11-17T15:00:00+00:00",
+      "summary": "“같은 GPU 32장, 같은 요청 3,456건. 처리 시간이 121.7분에서 47.2분으로 줄었습니다. GPU도 모델도 바꾸지 않았습니다. 바꾼 것은 두 가지입니다. 이미 계산한 결과를 GPU 밖에도 보관할 수 있게 했고, 같은 문서를 묻는 다음 요청이 그 결과를 가진 서버로 가게 했습니다.” 저희 팀은 사내 서비스가 쓰는 LLM 추론 플랫폼을 운영합니다. 모델을 GPU에 올리는 일부터 요청을 GPU로 나눠 보내는 게이트웨이까지 맡고 있습니다. 그래...",
+      "author": "raw.data / tony.chopper / evan.nave",
+      "tags": [
+        "AI",
+        "LLM"
+      ],
+      "image": "thumbs/5f0198a66267396c.jpg",
+      "firstSeen": "2026-11-30T23:34:51.708250+00:00"
+    },
+    {
+      "source": "kakao",
+      "sourceName": "카카오",
+      "color": "#FFB900",
+      "title": "if(kakao)26 현장 스케치",
+      "url": "https://tech.kakao.com/posts/849",
+      "date": "2026-11-16T15:00:00+00:00",
+      "summary": "지난 10월 13일과 14일, 카카오 AI 캠퍼스에서 if(kakao)26이 열렸습니다. ‘모든 연결에 지능을’이라는 주제 아래, 카카오가 만들어가는 AI 기술과 서비스를 소개하고 개발과 운영 과정에서 쌓은 경험을 나눴습니다. 현장과 온라인으로 함께해주신 모든 분께 감사드립니다. 올해 행사를 준비하며 집중한 것은 기술 세션과 만남이었습니다. 카카오가 도달한 지점과 아직 풀고 있는 문제를 솔직하게 공유하고, 비슷한 고민을 가진 사람들이 서로의 경험을 나눌...",
+      "author": "sue.cream / kakao tech",
+      "tags": [
+        "AI"
+      ],
+      "image": "thumbs/1910fcf3e8a5cfa3.jpg",
+      "firstSeen": "2026-11-30T23:34:51.708250+00:00"
     },
     {
       "source": "naver",
