@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:34:51.708250+00:00",
+  "generatedAt": "2026-12-01T23:34:25.494198+00:00",
   "backfillWindowDays": 365,
   "sources": [
     {
@@ -275,6 +275,22 @@
       ],
       "image": "",
       "firstSeen": "2026-11-16T23:34:52.266160+00:00"
+    },
+    {
+      "source": "socar",
+      "sourceName": "쏘카",
+      "color": "#00A0E9",
+      "title": "쏘픽 PM이 AI 에이전트로 풀어 본 여섯 가지 문제 — 초안은 AI가, 판단은 사람이",
+      "url": "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai",
+      "date": "2026-11-15T15:00:00+00:00",
+      "summary": "AI가 막힌 곳은 실행력이 아니라 맥락이었습니다",
+      "author": "",
+      "tags": [
+        "AI",
+        "AI 에이전트"
+      ],
+      "image": "",
+      "firstSeen": "2026-12-01T23:34:25.494198+00:00"
     },
     {
       "source": "woowahan",
