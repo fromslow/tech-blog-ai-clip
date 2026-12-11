@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:35:07.662403+00:00",
+  "generatedAt": "2026-12-10T23:34:56.022647+00:00",
   "backfillWindowDays": 365,
   "sources": [
     {
@@ -106,6 +106,130 @@
     }
   ],
   "posts": [
+    {
+      "source": "kakao",
+      "sourceName": "카카오",
+      "color": "#FFB900",
+      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+      "url": "https://tech.kakao.com/posts/853",
+      "date": "2026-12-10T15:00:00+00:00",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+      "author": "edwin.ai / james.e / jayden.x / brook.p / daniel.log",
+      "tags": [
+        "AI",
+        "온디바이스 AI",
+        "멀티모달"
+      ],
+      "image": "thumbs/f3e27556b8ffbb2f.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "toss",
+      "sourceName": "토스",
+      "color": "#3182F6",
+      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+      "url": "https://toss.tech/article/challenge2026",
+      "date": "2026-12-10T04:53:00+00:00",
+      "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+      "author": "",
+      "tags": [
+        "AI"
+      ],
+      "image": "thumbs/8f23fc2cbd409309.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "여기어때 웹 검색 개편기",
+      "url": "https://techblog.gccompany.co.kr/%EC%97%AC%EA%B8%B0%EC%96%B4%EB%95%8C-%EC%9B%B9-%EA%B2%80%EC%83%89-%EA%B0%9C%ED%8E%B8%EA%B8%B0-d7d098586db1?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:06:02+00:00",
+      "summary": "글. 에릭(Eric) / 서비스웹개발팀 안녕하세요. 서비스웹개발팀의 에릭입니다. 사내에서 “재검색 리팩토링” 프로젝트가 시작되기 전에 웹 검색 모듈을 미리 새로 만들어 두었습니다. 재검색은 검색 결과 화면에서 조건을 바꿔 다시 검색하는 기능입니다. 새로 만든 것은 국내 숙소, 해외 숙소, 항공, 해외 투어, 패키지 다섯 서비스의 검색이고, 웹 공통 헤더도 같이 새로 만들었습니다. 이 선준비 덕분에 재검색 리팩토링은 큰 어려움 없이 마무리됐습니다. 코드는 대부분 Claude Code가 썼습니다. 작",
+      "author": "에릭Eric_jeong(정용욱)",
+      "tags": [
+        "LLM"
+      ],
+      "image": "thumbs/b45ab7738c289875.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "LLM 에이전트로 임베딩 모델 학습 자동화하기",
+      "url": "https://techblog.gccompany.co.kr/llm-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EC%9E%84%EB%B2%A0%EB%94%A9-%EB%AA%A8%EB%8D%B8-%ED%95%99%EC%8A%B5-%EC%9E%90%EB%8F%99%ED%99%94%ED%95%98%EA%B8%B0-2e174d5e0d80?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:06:01+00:00",
+      "summary": "그림 일곱 장으로 보는 여기어때 자동 학습·평가 하네스 글. 이철우(Whale) / 랭킹추천개발팀 2026년 11월, AI와 함께 쓴 리만 가설의 증명이 공개됐습니다. 사람이 통독할 수 없는 분량인데도 진지하게 받아들여진 것은, 증명을 만든 쪽과 무관한 검증기들이 결과를 기계적으로 확인했기 때문입니다. 검색 품질에는 옳고 그름을 확정해 주는 검증기가 없어서, 여러 겹의 판정 기준이 그 역할을 대신합니다. 이 글은 여기어때 시멘틱 검색에 쓰는 임베딩 모델을 그 기준에 따라 학습하고 평가하는 자동 학",
+      "author": "Whale",
+      "tags": [
+        "LLM",
+        "AI",
+        "임베딩"
+      ],
+      "image": "thumbs/d7815b51d2f986cb.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "여기어때 시멘틱 검색 도입기",
+      "url": "https://techblog.gccompany.co.kr/%EC%97%AC%EA%B8%B0%EC%96%B4%EB%95%8C-%EC%8B%9C%EB%A9%98%ED%8B%B1-%EA%B2%80%EC%83%89-%EB%8F%84%EC%9E%85%EA%B8%B0-4416d71c22b3?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:06:01+00:00",
+      "summary": "글. 서창균(Ocean) / 랭킹추천개발팀 안녕하세요. 랭킹추천개발팀 오션입니다. 검색했는데 결과가 한 건도 나오지 않는 경우를 저희는 NR(No Result)이라고 부릅니다. 여기어때 검색은 오랫동안 이 NR을 줄이는 일을 해 왔고, 국내 숙소 검색에 넣은 시멘틱 검색(Semantic Search)도 그 일의 연장입니다. 이 글에는 NR을 어떻게 줄여 왔는지, 그래도 남은 것이 무엇이었는지, 그것을 시멘틱 검색으로 어떻게 풀었는지를 순서대로 적었습니다. 용어부터 짚고 가겠습니다. 렉시컬(Lexi",
+      "author": "서창균Ocean(오션) / 랭킹추천개발팀",
+      "tags": [
+        "임베딩"
+      ],
+      "image": "thumbs/d2adc832fd8e63c3.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "“종로3가역 근처 모텔”은 왜 차단됐을까?",
+      "url": "https://techblog.gccompany.co.kr/%EC%A2%85%EB%A1%9C3%EA%B0%80%EC%97%AD-%EA%B7%BC%EC%B2%98-%EB%AA%A8%ED%85%94-%EC%9D%80-%EC%99%9C-%EC%B0%A8%EB%8B%A8%EB%90%90%EC%9D%84%EA%B9%8C-fd48b8c5ff3f?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:06:01+00:00",
+      "summary": "글. 김정훈(Dovy) / 검색플랫폼개발팀 안녕하세요. 검색플랫폼개발팀 도비입니다. 숙소 검색에 시멘틱 검색을 적용하면서, 키워드가 정확히 맞지 않는 검색어에도 의미가 가까운 숙소를 보여 줄 수 있게 됐습니다. 대신 키워드 검색에서는 신경 쓰지 않아도 됐던 문제들이 새로 생겼습니다. 검색어와 정확히 맞는 결과를 어떻게 먼저 보여 줄지, 위치나 조건처럼 의미만으로는 잡기 어려운 표현을 어떻게 다룰지 같은 것들입니다. 그중 하나가 걸러야 할 검색어였습니다. 임베딩은 어떤 문장이 들어와도 가장 가까운 ",
+      "author": "김정훈Dovy(도비) / 검색개발팀",
+      "tags": [
+        "임베딩"
+      ],
+      "image": "thumbs/088ad6bd6ebdc99b.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "에이전트가 읽는 디자인시스템 MCP 구축기 1편",
+      "url": "https://techblog.gccompany.co.kr/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%94%94%EC%9E%90%EC%9D%B8%EC%8B%9C%EC%8A%A4%ED%85%9C-mcp-%EA%B5%AC%EC%B6%95%EA%B8%B0-1%ED%8E%B8-fd09c55145d9?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:01:02+00:00",
+      "summary": "글. 안소진(Heidi) / Core UX팀 “단순 정보를 설명할 때는 어떤 컬러의 태그를 써야 해요?” 디자인 시스템을 운영하는 입장에서 가이드를 물어보는 질문은 한달에 몇 번씩 듣는 질문이에요. 여기어때 디자인 시스템(YDS)에는 이미 가이드가 있었지만, 가이드 양이 워낙 방대해 때때로 개발자도, PO도, 다른 디자이너도 종종 플랫폼 디자이너에게 묻곤 했습니다. 게다가 여기어때 디자인 시스템(YDS) 피그마 파일은 컴포넌트와 가이드가 워낙 많이 쌓여, 늘 용량이 꽉 찬 상태였어요. 파일 하나 ",
+      "author": "Heidi Ahn",
+      "tags": [
+        "AI 에이전트"
+      ],
+      "image": "thumbs/e24a4cdfea8bad20.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
+    {
+      "source": "gccompany",
+      "sourceName": "여기어때",
+      "color": "#FF3D77",
+      "title": "에이전트가 읽는 디자인시스템 MCP 구축기 2편",
+      "url": "https://techblog.gccompany.co.kr/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%94%94%EC%9E%90%EC%9D%B8%EC%8B%9C%EC%8A%A4%ED%85%9C-mcp-%EA%B5%AC%EC%B6%95%EA%B8%B0-2%ED%8E%B8-23602a08d9e2?source=rss----18356045d353---4",
+      "date": "2026-12-10T00:01:02+00:00",
+      "summary": "글. 이승연(Sally) / Service Factory팀 “이 링크 보고 개발해줘.” 요즘은 다들 AI로 개발하다 보니, UI 개발도 이렇게 시작해요. 피그마 링크를 AI에게 던지고 “이거 개발해줘”라고 하면, 피그마 MCP가 수치를 읽어 오고 에이전트가 코드를 써요. 눈으로 버튼 높이를 재고 색상값을 옮겨 적는 일은 이미 옛날 이야기죠. 그런데 화면 시안 링크와 달리, 디자인 시스템 가이드에서 필요한 컴포넌트의 링크를 찾아내기까지가 문제였어요. 이 글은 YDS MCP 구축기 2편이에요. 1편 ",
+      "author": "Sally 이승연 / Service Factory팀",
+      "tags": [
+        "AI 에이전트"
+      ],
+      "image": "thumbs/1c5267f56c5bb1f2.jpg",
+      "firstSeen": "2026-12-10T23:34:56.022647+00:00"
+    },
     {
       "source": "kakao",
       "sourceName": "카카오",
