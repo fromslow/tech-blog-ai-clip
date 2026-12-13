@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:35:47.462187+00:00",
+  "generatedAt": "2026-12-13T04:48:42.618140+00:00",
   "backfillWindowDays": 365,
   "sources": [
     {
@@ -223,7 +223,7 @@
       "url": "https://techblog.gccompany.co.kr/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%94%94%EC%9E%90%EC%9D%B8%EC%8B%9C%EC%8A%A4%ED%85%9C-mcp-%EA%B5%AC%EC%B6%95%EA%B8%B0-2%ED%8E%B8-23602a08d9e2?source=rss----18356045d353---4",
       "date": "2026-12-10T00:01:02+00:00",
       "summary": "글. 이승연(Sally) / Service Factory팀 “이 링크 보고 개발해줘.” 요즘은 다들 AI로 개발하다 보니, UI 개발도 이렇게 시작해요. 피그마 링크를 AI에게 던지고 “이거 개발해줘”라고 하면, 피그마 MCP가 수치를 읽어 오고 에이전트가 코드를 써요. 눈으로 버튼 높이를 재고 색상값을 옮겨 적는 일은 이미 옛날 이야기죠. 그런데 화면 시안 링크와 달리, 디자인 시스템 가이드에서 필요한 컴포넌트의 링크를 찾아내기까지가 문제였어요. 이 글은 YDS MCP 구축기 2편이에요. 1편 ",
-      "author": "Sally 이승연 / Service Factory팀",
+      "author": "Sally 이승연",
       "tags": [
         "AI 에이전트"
       ],
@@ -421,7 +421,7 @@
       "url": "https://techblog.gccompany.co.kr/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%95%B1-url-scheme-%EB%94%B8-%EA%B9%8D-%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EA%B8%B0-ac7823e8fb47?source=rss----18356045d353---4",
       "date": "2026-11-20T00:01:03+00:00",
       "summary": "URL Scheme 생성·검증 도구를 만들며 배운 것들 글. 이승연(Sally) / Service Factory팀 혹시 이런 문자열, 본 적 있으세요? youtube://watch?v=NvDkY-yabC4 http:// 도 https:// 도 아닌, URL 같으면서도 어딘가 낯선 이 한 줄. 바로 URL Scheme 이에요. 흔히 앱 스킴 이라고 부르죠. URL Scheme은 앱 안의 특정 화면으로 곧장 데려다주는 링크예요. 웹에서 URL로 페이지를 열듯, 앱에서는 이 한 줄로 원하는 화면에 바로",
-      "author": "Sally 이승연 / Service Factory팀",
+      "author": "Sally 이승연",
       "tags": [
         "AI 에이전트"
       ],
